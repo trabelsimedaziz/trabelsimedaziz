@@ -22,6 +22,6 @@
 <text x="20" y="246" opacity="0"><tspan class="value">- Library Management System (JavaFX + MySQL, MVC)</tspan><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="264" opacity="0"><tspan class="value">- Event-booking system (PHP + MySQL)</tspan><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="282" opacity="0"><tspan class="value">- Smart Café QR ordering app (Node, Socket.io), in progress</tspan><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.25s" fill="freeze"/></text>
-<text x="20" y="300" opacity="0"><tspan class="value">- AWS labs: Lambda + EventBridge EC2 stop; Elastic Beanstalk</tspan><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.25s" fill="freeze"/></text>
+<text x="20" y="300" opacity="0"><tspan class="value">- AWS Lambda + EventBridge EC2 stop; Elastic Beanstalk</tspan><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="318" opacity="0"><tspan class="value">- Unity 2D games: Flappy Bird and Asteroids</tspan><animate attributeName="opacity" from="0" to="1" begin="0.70s" dur="0.25s" fill="freeze"/></text>
 </svg>
