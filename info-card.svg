@@ -31,5 +31,4 @@
 <text x="20" y="422" opacity="0"><tspan class="value">- AWS labs: Lambda + EventBridge EC2 stop; Elastic Beanstalk</tspan><animate attributeName="opacity" from="0" to="1" begin="0.95s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="440" opacity="0"><tspan class="value">- Squid/SquidGuard proxy server on Ubuntu Linux</tspan><animate attributeName="opacity" from="0" to="1" begin="1.00s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="458" opacity="0"><tspan class="value">- Unity 2D games: Flappy Bird and Asteroids</tspan><animate attributeName="opacity" from="0" to="1" begin="1.05s" dur="0.25s" fill="freeze"/></text>
-<text x="20" y="476" opacity="0"><tspan class="value">- Running SkyPay (digital subscriptions) and Aruma (e-commerce)</tspan><animate attributeName="opacity" from="0" to="1" begin="1.10s" dur="0.25s" fill="freeze"/></text>
 </svg>
