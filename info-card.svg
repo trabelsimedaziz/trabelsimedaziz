@@ -20,8 +20,6 @@
 <text x="20" y="230" opacity="0"><tspan class="value">- Linux servers, Squid proxy, Nextcloud, AWS</tspan><animate attributeName="opacity" from="0" to="1" begin="0.45s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="248" opacity="0"><tspan class="value">- Wi-Fi mesh, printer and office network support</tspan><animate attributeName="opacity" from="0" to="1" begin="0.50s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="266" opacity="0"><tspan class="value">- Corporate social media admin and account security</tspan><animate attributeName="opacity" from="0" to="1" begin="0.55s" dur="0.25s" fill="freeze"/></text>
-<text x="20" y="284" opacity="0"><tspan class="value">- Logos, posters, brand identity (Adobe Illustrator)</tspan><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.25s" fill="freeze"/></text>
-<text x="20" y="302" opacity="0"><tspan class="value">- E-commerce copy, Reels scripts and Meta Ads campaigns</tspan><animate attributeName="opacity" from="0" to="1" begin="0.65s" dur="0.25s" fill="freeze"/></text>
 
 <text x="20" y="332" opacity="0"><tspan class="label">Already built:</tspan><animate attributeName="opacity" from="0" to="1" begin="0.70s" dur="0.25s" fill="freeze"/></text>
 <text x="20" y="350" opacity="0"><tspan class="value">- NAU Convention Manager (Node.js, Express, MySQL), 2025</tspan><animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.25s" fill="freeze"/></text>
