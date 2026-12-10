@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T21:13:06.444276+00:00",
+  "fetched_at": "2026-12-10T22:56:15.897196+00:00",
   "username": "trabelsimedaziz",
   "days": [
     {
@@ -369,7 +369,7 @@
     },
     {
       "date": "2026-02-18",
-      "level": 2,
+      "level": 1,
       "count": 2
     },
     {
@@ -764,12 +764,12 @@
     },
     {
       "date": "2026-05-08",
-      "level": 4,
+      "level": 2,
       "count": 4
     },
     {
       "date": "2026-05-09",
-      "level": 4,
+      "level": 2,
       "count": 6
     },
     {
@@ -1829,23 +1829,28 @@
     },
     {
       "date": "2026-12-07",
-      "level": 4,
+      "level": 2,
       "count": 4
     },
     {
       "date": "2026-12-08",
-      "level": 1,
-      "count": 1
+      "level": 4,
+      "count": 16
     },
     {
       "date": "2026-12-09",
-      "level": 0,
-      "count": 0
+      "level": 4,
+      "count": 13
+    },
+    {
+      "date": "2026-12-10",
+      "level": 3,
+      "count": 7
     }
   ],
   "stats": {
-    "total": 136,
-    "current_streak": 0,
+    "total": 171,
+    "current_streak": 9,
     "longest_streak": 85,
     "best_day": {
       "date": "2026-05-10",
