@@ -15,7 +15,7 @@
 
 <h3>Certifications</h3>
 <a href="https://www.credly.com/badges/29b7ccda-a910-4ae2-8b4c-0c36dc0f597e/public_url" target="_blank">
-  <img src="badges/aws-cloud-foundations.png" alt="AWS Academy Graduate - Cloud Foundations" width="150">
+  <img src="badges/aws-academy-graduate-cloud-foundations-training-bad.png" alt="AWS Academy Graduate - Cloud Foundations" width="150">
 </a>
 
 </div>
