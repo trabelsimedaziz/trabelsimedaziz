@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T13:28:40.049568+00:00",
+  "fetched_at": "2026-12-28T16:50:59.907498+00:00",
   "username": "trabelsimedaziz",
   "days": [
     {
@@ -1824,12 +1824,17 @@
     },
     {
       "date": "2026-12-27",
+      "level": 2,
+      "count": 5
+    },
+    {
+      "date": "2026-12-28",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total": 204,
+    "total": 209,
     "current_streak": 0,
     "longest_streak": 85,
     "best_day": {
