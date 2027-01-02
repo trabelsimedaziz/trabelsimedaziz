@@ -5,6 +5,7 @@ import textwrap
 from pathlib import Path
 
 NOW = "Final-year CS student (IIT Sfax), IT administrator & developer"
+PUBLISHER = "Glyphscape on the Microsoft Store"
 STACK = (
     "Java, Python, JavaScript, Dart, C#, PHP, SQL, Spring Boot, Node.js, "
     "React, Flutter, JavaFX, Dash, OpenGL, Unity, MySQL, PostgreSQL, "
@@ -17,7 +18,7 @@ SECTIONS = [
         "AI agents, data dashboards, Linux and AWS deployment",
     ]),
     ("Already built", [
-        "Glyphscape: live wallpaper on the Microsoft Store (Python, OpenGL)",
+        "Glyphscape: live wallpaper for Windows (Python, OpenGL)",
         "Telecom signal dashboard (Dash, PostgreSQL)",
         "AEGIS smart door access control (Node.js, MQTT)",
         "Event booking microservices (Spring Boot, Docker)",
@@ -54,7 +55,7 @@ def labelled(label, text):
 
 
 def build_lines():
-    lines = labelled("Now", NOW) + labelled("Stack", STACK)
+    lines = labelled("Now", NOW) + labelled("Publisher", PUBLISHER) + labelled("Stack", STACK)
     for title, items in SECTIONS:
         lines.append((title, ""))
         for item in items:

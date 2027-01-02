@@ -1,6 +1,7 @@
 <div align="center">
 
 <h3>Med Aziz Trabelsi</h3>
+<p>Final-year CS student · IT administrator · <a href="https://apps.microsoft.com/detail/9NZ876K3PHV1">Microsoft Store publisher</a></p>
 <img src="./contrib-heatmap.svg" width="860" alt="Contribution graph" />
 <br><br>
 
@@ -22,7 +23,7 @@
 </tr>
 <tr>
 <td><b>Glyphscape</b><br><a href="https://apps.microsoft.com/detail/9NZ876K3PHV1">Microsoft Store</a> · <a href="https://zikuu.itch.io/glyphscape">itch.io</a></td>
-<td>A live Windows wallpaper of 40,000 letters that changes with what you are doing</td>
+<td>A live Windows wallpaper of 40,000 letters that changes with what you are doing. Passed Microsoft's app certification.</td>
 <td>Python, OpenGL, Win32 API</td>
 </tr>
 <tr>
